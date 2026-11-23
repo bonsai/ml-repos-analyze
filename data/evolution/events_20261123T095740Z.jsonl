@@ -1,0 +1,11 @@
+{"event": "file_changed", "full_name": "bonsai/furipe-crx", "path": "data/checked_at.txt", "old_size": 33, "new_size": 33, "detected_at": "2026-11-23T10:01:44+00:00"}
+{"event": "file_changed", "full_name": "bonsai/furipe-crx", "path": "data/furipe-home.html", "old_size": 45091, "new_size": 45112, "detected_at": "2026-11-23T10:01:44+00:00"}
+{"event": "file_added", "full_name": "bonsai/ml-repos-analyze", "path": "data/evolution/events_20261116T084429Z.jsonl", "new_size": 6201, "detected_at": "2026-11-23T10:01:44+00:00"}
+{"event": "file_added", "full_name": "bonsai/ml-repos-analyze", "path": "data/evolution/file_manifests_20261116T084429Z.errors.jsonl", "new_size": 12314, "detected_at": "2026-11-23T10:01:44+00:00"}
+{"event": "file_added", "full_name": "bonsai/ml-repos-analyze", "path": "data/evolution/file_manifests_20261116T084429Z.jsonl", "new_size": 8346092, "detected_at": "2026-11-23T10:01:44+00:00"}
+{"event": "file_added", "full_name": "bonsai/ml-repos-analyze", "path": "data/evolution/manifest_diff_20261116T084429Z.md", "new_size": 653, "detected_at": "2026-11-23T10:01:44+00:00"}
+{"event": "file_added", "full_name": "bonsai/orochi", "path": "tools/muse-crx/smoke-voice.mjs", "new_size": 1614, "detected_at": "2026-11-23T10:01:44+00:00"}
+{"event": "file_changed", "full_name": "bonsai/orochi", "path": "HANDOVER.md", "old_size": 4987, "new_size": 6288, "detected_at": "2026-11-23T10:01:44+00:00"}
+{"event": "file_changed", "full_name": "bonsai/orochi", "path": "ISSUE_LOG.md", "old_size": 1796, "new_size": 2184, "detected_at": "2026-11-23T10:01:44+00:00"}
+{"event": "file_changed", "full_name": "bonsai/orochi", "path": "tools/muse-crx/README.md", "old_size": 1613, "new_size": 3995, "detected_at": "2026-11-23T10:01:44+00:00"}
+{"event": "file_changed", "full_name": "bonsai/orochi", "path": "tools/muse-crx/muse-crx.ts", "old_size": 4194, "new_size": 10170, "detected_at": "2026-11-23T10:01:44+00:00"}
