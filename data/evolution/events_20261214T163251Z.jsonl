@@ -1,0 +1,6 @@
+{"event": "file_changed", "full_name": "bonsai/furipe-crx", "path": "data/checked_at.txt", "old_size": 33, "new_size": 33, "detected_at": "2026-12-14T16:36:42+00:00"}
+{"event": "file_changed", "full_name": "bonsai/furipe-crx", "path": "data/furipe-home.html", "old_size": 45012, "new_size": 45101, "detected_at": "2026-12-14T16:36:42+00:00"}
+{"event": "file_added", "full_name": "bonsai/ml-repos-analyze", "path": "data/evolution/events_20261207T104121Z.jsonl", "new_size": 19539, "detected_at": "2026-12-14T16:36:42+00:00"}
+{"event": "file_added", "full_name": "bonsai/ml-repos-analyze", "path": "data/evolution/file_manifests_20261207T104121Z.errors.jsonl", "new_size": 12299, "detected_at": "2026-12-14T16:36:42+00:00"}
+{"event": "file_added", "full_name": "bonsai/ml-repos-analyze", "path": "data/evolution/file_manifests_20261207T104121Z.jsonl", "new_size": 8381642, "detected_at": "2026-12-14T16:36:42+00:00"}
+{"event": "file_added", "full_name": "bonsai/ml-repos-analyze", "path": "data/evolution/manifest_diff_20261207T104121Z.md", "new_size": 618, "detected_at": "2026-12-14T16:36:42+00:00"}
